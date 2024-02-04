@@ -1,0 +1,11 @@
+Name		Points for quiz		Points for midterm
+Olivia			91			            92
+Emma			87			            56
+Charolette		91			            65
+Ryan			23			            42
+Rachel			99			            62
+Randy			91			            62
+Larry			23			            90
+Boby			91			            80
+Rexa			99			            -1
+Rexy			99			            90

@@ -1,0 +1,8 @@
+Name		Points for homework		Points for quiz        Points for midterm			Points for final exam
+Olivia			89			             92			                90					-1
+Emma			87			             56			                -1					-1
+Charolette		81			             65			                -1					-1
+Amelia			23			             42			                -1					-1
+Rick			69			             88			                -1					-1
+Alex			70			             85			                -1					-1
+Abel			80			             88			                -1					-1

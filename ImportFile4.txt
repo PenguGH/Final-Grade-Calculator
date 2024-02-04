@@ -1,0 +1,5 @@
+Name		    Points for quiz 	points for midterm	    points for final exam
+Olivia			     89			            92			            0
+Emma			     87		            	56			            0
+Charolette		     81			            65			            0
+Amelia			     23			            42			            0

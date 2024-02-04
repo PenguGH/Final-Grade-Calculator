@@ -1,0 +1,5 @@
+Name		    Points for final exam
+Emma			        77
+Olivia			        97
+Amelia		            82
+Charolette			    69
